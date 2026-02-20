@@ -28,3 +28,29 @@ if (!("IntersectionObserver" in window)) {
     observer.observe(el);
   });
 }
+
+document.querySelectorAll("a[href]").forEach((link) => {
+  const href = link.getAttribute("href");
+
+  if (!href) {
+    return;
+  }
+
+  let url;
+
+  try {
+    url = new URL(href, window.location.href);
+  } catch {
+    return;
+  }
+
+  const isHttp = url.protocol === "http:" || url.protocol === "https:";
+  const isExternal = isHttp && url.origin !== window.location.origin;
+
+  if (!isExternal) {
+    return;
+  }
+
+  link.setAttribute("target", "_blank");
+  link.setAttribute("rel", "noopener noreferrer");
+});
