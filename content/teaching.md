@@ -72,9 +72,9 @@ This course teaches the fundamental principles of networks, both communication a
 
 <hr>
 <p>
-<div class="entry-figure"><img src="/files/photo_wcn.jpeg" style="border:10px solid #eae4d0;"/></div>
-
 <h3> ECE 60022: Wireless Communication Networks - Spring 2022 (Purdue) </h3>
+
+<div class="entry-figure"><img src="/files/photo_wcn.jpeg" style="border:10px solid #eae4d0;"/></div>
 
 This course covers fundamental concepts in mobile wireless systems, such as channel modeling, cellular systems, resource allocation, and edge intelligence. Besides understanding the methodologies driving emerging and legacy wireless systems, the course introduces the engineering challenges to be considered in NextG systems.
 
@@ -87,9 +87,9 @@ This course covers fundamental concepts in mobile wireless systems, such as chan
 
 
 <hr>
-<div class="entry-figure"><img src="/files/photo_pds.png" style="border:10px solid #eae4d0;"/></div>
-
 <h3> ECE 20875: Python for Data Science - Fall 2019 to Fall 2021 (Purdue) </h3>
+
+<div class="entry-figure"><img src="/files/photo_pds.png" style="border:10px solid #eae4d0;"/></div>
 
 This course will introduce Python programming to students through data science problems. Students will learn Python concepts as well as introductory data science topics, and will use their knowledge of Python (and prior programming experience) to implement data analyses.
 
@@ -206,10 +206,6 @@ This course teaches mathematical tools to analyze, manipulate, and preserve sign
 <li> <b>Syllabus</b>: From <a href="/files/ELE201_Syllabus_Spring_2018.pdf">Spring 2018</a>.
 </ul>
 </p>
-
-
-
-<hr>
 
 
 

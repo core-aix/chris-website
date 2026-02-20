@@ -351,7 +351,6 @@ a {
 
 .page-content h3 {
   margin-top: 0.8rem;
-  clear: both;
 }
 
 .page-content img {
@@ -375,12 +374,6 @@ a {
   float: left !important;
   margin-right: 1rem;
   margin-bottom: 0.8rem;
-}
-
-.page-content p::after {
-  content: "";
-  display: block;
-  clear: both;
 }
 
 .page-content hr {
