@@ -2,7 +2,6 @@
 
 This project contains:
 
-- A complete source mirror of the original site in `original-site/`
 - A modernized Hugo implementation in the project root
 - Netlify deployment config in `netlify.toml`
 
