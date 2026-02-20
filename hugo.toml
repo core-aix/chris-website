@@ -1,0 +1,12 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Christopher G. Brinton"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Official website of Christopher G. Brinton, Elmore Associate Professor of ECE at Purdue University."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
