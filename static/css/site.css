@@ -19,7 +19,7 @@ body {
 }
 
 body {
-  font-family: "Source Serif 4", Georgia, serif;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
   color: var(--text);
   background: linear-gradient(165deg, #eef4f7, #f7f8f4 28%, #f5eee6 100%);
   min-height: 100vh;
@@ -74,7 +74,7 @@ nav a,
 h1,
 h2,
 h3 {
-  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  font-family: "Avenir Next", "Gill Sans", "Trebuchet MS", sans-serif;
 }
 
 .brand {
@@ -112,9 +112,24 @@ main {
   margin-top: 0.75rem;
   padding: 2rem;
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
+  grid-template-columns: 1.25fr 0.75fr;
   gap: 1.5rem;
   align-items: center;
+}
+
+.hero-meta {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+}
+
+.hero-meta p {
+  margin: 0.28rem 0;
+}
+
+.hero-meta .hero-photo {
+  margin-bottom: 0.6rem;
 }
 
 .eyebrow {
@@ -232,14 +247,85 @@ a {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.65rem;
+  align-items: center;
+  justify-items: center;
 }
 
 .sponsor-row img {
-  max-width: 100%;
+  width: 120px;
+  height: 42px;
+  display: block;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 0.4rem;
+  padding: 0.25rem 0.45rem;
+  object-fit: contain;
+}
+
+.research-intro-figures {
+  max-width: 420px;
+}
+
+.research-intro-figures img {
+  max-height: 88px;
+  object-fit: contain;
+  justify-self: center;
+}
+
+.page-content .entry-figure {
+  float: right;
+  width: 220px;
+  height: 150px;
+  margin: 0 0 0.8rem 1rem;
+}
+
+.page-content .entry-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px;
+  padding: 0.35rem;
+}
+
+.figure-grid {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0.6rem 0 1rem;
+}
+
+.figure-grid.two-up {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.figure-grid img {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.35rem;
+}
+
+.hero-figures {
+  max-width: 560px;
+}
+
+.hero-figures img {
+  max-height: 130px;
+  object-fit: contain;
+  justify-self: center;
+}
+
+.inline-figure {
+  width: min(300px, 100%);
+  display: block;
+  float: none;
+  margin: 0.5rem auto 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.35rem;
 }
 
 .site-footer {
@@ -255,13 +341,64 @@ a {
   font-size: 0.95rem;
 }
 
+.page-hero h1 {
+  margin: 0;
+}
+
+.page-content h2 {
+  margin-top: 0.4rem;
+}
+
+.page-content h3 {
+  margin-top: 0.8rem;
+  clear: both;
+}
+
+.page-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-content div[style*="float: right"],
+.page-content div[style*="float:right"],
+.page-content img[style*="float: right"],
+.page-content img[style*="float:right"] {
+  float: right !important;
+  margin-left: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.page-content div[style*="float: left"],
+.page-content div[style*="float:left"],
+.page-content img[style*="float: left"],
+.page-content img[style*="float:left"] {
+  float: left !important;
+  margin-right: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.page-content p::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.page-content hr {
+  clear: both;
+}
+
 .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js .reveal {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
 
-.reveal.is-visible {
+.js .reveal.is-visible {
   opacity: 1;
   transform: none;
 }
@@ -273,8 +410,17 @@ a {
 
   .grid.two,
   .grid.three,
-  .sponsor-row {
+  .sponsor-row,
+  .figure-grid.two-up {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .page-content div[style*="float"],
+  .page-content img[style*="float"],
+  .page-content .entry-figure {
+    float: none !important;
+    display: block;
+    margin: 0.45rem auto 0.9rem !important;
   }
 }
 
@@ -296,7 +442,12 @@ a {
 
   .grid.two,
   .grid.three,
-  .sponsor-row {
+  .sponsor-row,
+  .figure-grid.two-up {
     grid-template-columns: 1fr;
+  }
+
+  .inline-figure {
+    margin: 0.35rem auto 0.85rem;
   }
 }

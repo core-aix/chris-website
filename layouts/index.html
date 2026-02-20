@@ -3,102 +3,20 @@
     <div class="hero-copy">
       <p class="eyebrow">Purdue University</p>
       <h1>Christopher G. Brinton, PhD</h1>
-      <p class="lead">Elmore Associate Professor of Electrical and Computer Engineering, Faculty Director of the HIVE Entrepreneurship Center, and lead of the ION Lab.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="#research">Explore Research</a>
+        <a class="btn primary" href="/research/">Explore Research</a>
         <a class="btn" href="/files/cv.pdf">CV</a>
       </div>
     </div>
-    <img src="/images/chris-brinton.jpg" alt="Portrait of Christopher Brinton" class="hero-photo">
+    <aside class="hero-meta">
+      <img src="/files/190xNxphoto3_cropped.jpeg.pagespeed.ic.e4nivecrb1.jpg" alt="Portrait of Christopher Brinton" class="hero-photo">
+      <p><strong>Office:</strong> MSEE 342</p>
+      <p><strong>Email:</strong> cgbrinto@purdue.edu</p>
+      <p><strong>Phone:</strong> (765) 494-3538</p>
+    </aside>
   </section>
 
-  <section id="about" class="panel reveal">
-    <h2>About</h2>
-    <p>Christopher Brinton is an Elmore Associate Professor in <a href="https://engineering.purdue.edu/ECE">ECE at Purdue University</a>. His group studies intelligence optimization for modern networks, with work spanning federated/fog learning, NextG wireless systems, and social learning networks.</p>
-    <p>Before Purdue, he was Associate Director of Princeton's EDGE Lab and a Lecturer in Electrical Engineering. He also co-founded <a href="https://www.zoomi.ai">Zoomi</a>, a learning analytics startup based on his research.</p>
-  </section>
-
-  <section id="research" class="panel reveal">
-    <h2>Research (ION Lab)</h2>
-    <div class="grid two">
-      <article>
-        <h3>Federated Learning in Heterogeneous Networks</h3>
-        <p>Algorithms and theory for distributed model training when devices differ in compute, communication, and local data statistics.</p>
-      </article>
-      <article>
-        <h3>Fog Learning Orchestration</h3>
-        <p>Cloud-to-edge coordination strategies that balance model quality, service latency, and energy efficiency.</p>
-      </article>
-      <article>
-        <h3>Data-Driven Wireless Optimization</h3>
-        <p>Cross-layer methods for signal detection, resource allocation, and robust NextG protocol design.</p>
-      </article>
-      <article>
-        <h3>Social Learning Networks</h3>
-        <p>Personalized and privacy-aware analytics for educational systems using clickstream and interaction data.</p>
-      </article>
-    </div>
-    <p class="inline-link"><a href="https://www.cbrinton.net/research.html">Original research page archive</a></p>
-  </section>
-
-  <section id="publications" class="panel reveal">
-    <h2>Selected Publications</h2>
-    <ul class="clean-list">
-      <li><strong>Decentralized Sporadic Federated Learning</strong> - ICLR 2025 (Spotlight)</li>
-      <li><strong>Hierarchical Federated Learning with Multi-Timescale Gradient Correction</strong> - NeurIPS 2024</li>
-      <li><strong>Robust Non-Linear Feedback Coding via Power-Constrained Deep Learning</strong> - ICML 2023</li>
-      <li><strong>Multi-Stage Hybrid Learning over Large-Scale Fog Networks</strong> - IEEE/ACM ToN 2022 (2024 Bennett Prize)</li>
-    </ul>
-    <p class="inline-link"><a href="https://www.cbrinton.net/pubs.html">See broader publication list</a></p>
-  </section>
-
-  <section id="teaching" class="panel reveal">
-    <h2>Teaching</h2>
-    <ul class="clean-list">
-      <li><strong>ECE 647</strong> - Performance Modeling of Computer Communication Networks (Spring 2025-present)</li>
-      <li><strong>ECE 301</strong> - Signals and Systems (Fall 2022-present)</li>
-      <li><strong>ECE 547</strong> - Introduction to Computer Communication Networks (Fall 2023-present)</li>
-      <li><strong>HON 399</strong> - Principles of Networks (Fall 2023)</li>
-      <li><strong>ECE 20875</strong> - Python for Data Science (Fall 2019-Fall 2021)</li>
-    </ul>
-    <p class="inline-link"><a href="https://www.cbrinton.net/teaching.html">Full teaching history</a></p>
-  </section>
-
-  <section id="recognition" class="panel reveal">
-    <h2>Recognition</h2>
-    <ul class="clean-list">
-      <li>ACM Mobihoc Best Paper Award Runner Up (2025)</li>
-      <li>NeurIPS Top Reviewer (2025)</li>
-      <li>DARPA Director's Fellowship (2024)</li>
-      <li>IEEE ComSoc William Bennett Prize (2024)</li>
-      <li>AFOSR YIP, DARPA YFA, NSF CAREER, ONR YIP (2022-2024)</li>
-    </ul>
-    <div class="sponsor-row">
-      <img src="/images/sponsor-onr.png" alt="ONR">
-      <img src="/images/sponsor-nsf.png" alt="NSF">
-      <img src="/images/sponsor-darpa.png" alt="DARPA">
-      <img src="/images/sponsor-afosr.png" alt="AFOSR">
-    </div>
-  </section>
-
-  <section id="other" class="panel reveal">
-    <h2>Books, Startup, and Interests</h2>
-    <div class="grid three">
-      <article>
-        <img src="/images/power-of-networks.jpg" alt="The Power of Networks cover">
-        <h3>The Power of Networks</h3>
-        <p>Co-authored with Mung Chiang and published by Princeton University Press.</p>
-      </article>
-      <article>
-        <img src="/images/zoomi-logo.jpg" alt="Zoomi logo">
-        <h3>Zoomi</h3>
-        <p>Co-founded learning analytics startup serving over one million users.</p>
-      </article>
-      <article>
-        <img src="/images/guitar.jpg" alt="Guitar performance photo">
-        <h3>Music</h3>
-        <p>Long-time guitarist with interests in electric, acoustic, and classical styles.</p>
-      </article>
-    </div>
+  <section class="panel reveal page-content">
+    {{ .Content }}
   </section>
 {{ end }}
