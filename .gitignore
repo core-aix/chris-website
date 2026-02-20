@@ -1,2 +1,7 @@
 # Local Netlify folder
 .netlify
+
+# Hugo generated output/cache
+public/
+resources/
+.hugo_build.lock
